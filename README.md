@@ -13,21 +13,21 @@
 
 ### The ultra-fast, high-converting luxury e-commerce template engineered for Next.js 16, React 19, and modern headless backends.
 
-[🌐 **Explore Live Demo**](https://aurora.jumpertheme.com) • [⚡ **Get Source Code (50% Off: $24.50)**](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5) • [🛠️ **Turnkey Headless Setup ($1,500)**](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce)
+[🌐 **Explore Live Demo**](https://aurora.jumpertheme.com) • [⚡ **Get Source Code (50% Off: $19.50)**](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5) • [🎨 **QuietCraft UI Pro ($3 w/ FIRST50)**](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50)
 
 </div>
 
 ---
 
 > [!NOTE]
-> 🎁 **FREE RESOURCE**: Track your freelance clients, income, and invoices with the [Freelancer Client & Finance Hub ($0+)](https://jumpertheme.gumroad.com/l/wquiba). Free instant download!
+> 🎁 **FREE MIT UI STARTER**: Looking for clean anti-slop React 19 + Tailwind v4 design tokens and `AGENTS.md` rules? Try [QuietCraft UI Lite (Live Demo)](https://tolga571.github.io/quietcraft-ui-lite/) or get the [16-block Pro Kit for $3 (code `FIRST50`)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50).
 
 ## ⚡ Launch Special — Early-Bird Developer Discount
 
 > [!TIP]
 > **First 5 Developers Special**: Use promo code **`FIRST5`** at checkout on Gumroad to claim **50% OFF** the full commercial source code:
 >
-> 🛒 **[Claim Developer License for $24.50 (Regular $49)](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5)**
+> 🛒 **[Claim Developer License for $19.50 (Regular $39)](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5)**
 >
 > *Includes full Next.js 16 source code, TypeScript types, 14 mock products, integration guides for Shopify/Medusa/Stripe, and perpetual commercial rights.*
 
