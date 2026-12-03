@@ -13,21 +13,21 @@
 
 ### The ultra-fast, high-converting luxury e-commerce template engineered for Next.js 16, React 19, and modern headless backends.
 
-[🌐 **Explore Live Demo**](https://aurora.jumpertheme.com) • [⚡ **Get Source Code (50% Off: $19.50)**](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5) • [🎨 **QuietCraft UI Pro ($3 w/ FIRST50)**](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50)
+[🌐 **Explore Live Demo**](https://aurora.jumpertheme.com) • [⚡ **Get Source Code (50% Off: $19.50)**](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST50) • [🎨 **QuietCraft UI Pro ($12 w/ FIRST50)**](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50)
 
 </div>
 
 ---
 
 > [!NOTE]
-> 🎁 **FREE MIT UI STARTER**: Looking for clean anti-slop React 19 + Tailwind v4 design tokens and `AGENTS.md` rules? Try [QuietCraft UI Lite (Live Demo)](https://tolga571.github.io/quietcraft-ui-lite/) or get the [16-block Pro Kit for $3 (code `FIRST50`)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50).
+> 🎁 **FREE MIT UI STARTER**: Looking for clean anti-slop React 19 + Tailwind v4 design tokens and `AGENTS.md` rules? Try [QuietCraft UI Lite (Live Demo)](https://tolga571.github.io/quietcraft-ui-lite/) or get the [16-block Pro Kit for $12 (code `FIRST50`)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50).
 
 ## ⚡ Launch Special — Early-Bird Developer Discount
 
 > [!TIP]
-> **First 5 Developers Special**: Use promo code **`FIRST5`** at checkout on Gumroad to claim **50% OFF** the full commercial source code:
+> **Launch Developer Special**: Use promo code **`FIRST50`** at checkout on Gumroad to claim **50% OFF** the full commercial source code:
 >
-> 🛒 **[Claim Developer License for $19.50 (Regular $39)](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5)**
+> 🛒 **[Claim Developer License for $19.50 (Regular $39)](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST50)**
 >
 > *Includes full Next.js 16 source code, TypeScript types, 14 mock products, integration guides for Shopify/Medusa/Stripe, and perpetual commercial rights.*
 
@@ -113,7 +113,7 @@ aurora-luxe/
 
 ## 📦 What's Included in the Commercial Package?
 
-When you purchase the template on [Gumroad](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5):
+When you purchase the template on [Gumroad](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST50):
 1. **Full Production Source Code**: Complete Next.js 16 + React 19 + Tailwind v4 TypeScript repository.
 2. **Commercial License**: Build unlimited client projects or your own luxury brand.
 3. **Backend Integration Blueprints**: Step-by-step documentation for Shopify GraphQL, Stripe, and Medusa.
@@ -125,7 +125,7 @@ When you purchase the template on [Gumroad](https://jumpertheme.gumroad.com/l/au
 
 - 🌐 **Live Demo**: [https://aurora.jumpertheme.com](https://aurora.jumpertheme.com)
 - 🛒 **Gumroad Store**: [https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce)
-- 🎫 **50% Coupon Link**: [https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST5)
+- 🎫 **50% Coupon Link**: [https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST50](https://jumpertheme.gumroad.com/l/aurora-luxe-ecommerce/FIRST50)
 - 💼 **Custom Enterprise / Turnkey Deployment ($1,500)**: Need a custom Shopify Headless setup in under 48 hours? Contact `gultekin.tolga571@gmail.com` or message via Gumroad.
 
 ---
